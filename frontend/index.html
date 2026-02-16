@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackEval - AI-Powered Hackathon Project Evaluator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="grid-overlay"></div>
+    
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">⚡ Verdictx</div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Rankings</a>
+                <a href="projects.html" class="nav-link">All Projects</a>
+                <a href="add-project.html" class="nav-link">Add Project</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="hero">
+            <h1>AI-Powered Hackathon Evaluation</h1>
+            <p>Intelligent pre-selection using OpenAI and BERT models to evaluate innovation, clarity, and potential</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;">
+                <a href="add-project.html" class="btn btn-primary">Submit Project</a>
+                <a href="projects.html" class="btn btn-secondary">View All Projects</a>
+            </div>
+        </section>
+        
+        <div class="cyber-line"></div>
+        
+        <div class="stats-grid" id="stats-container">
+            <!-- Stats will be loaded here -->
+        </div>
+        
+        <section>
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 3rem; background: var(--gradient-cyber); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                🏆 Top Ranked Projects
+            </h2>
+            <div class="rankings-grid" id="rankings-container">
+                <!-- Rankings will be loaded here -->
+            </div>
+        </section>
+    </main>
+    
+    <script src="app.js"></script>
+</body>
+</html>

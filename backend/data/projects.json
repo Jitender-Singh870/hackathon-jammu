@@ -1,0 +1,104 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "team_name": "Tourism",
+      "project_title": "AI-Powered Meeting Summarizer",
+      "problem_statement": "Remote teams waste hours in meetings. No one remembers decisions clearly.",
+      "solution": "A real-time AI assistant that:\n\nRecords meeting audio\n\nTranscribes it\n\nExtracts action items\n\nAssigns tasks automatically\n\nIntegrates with Slack & Jira",
+      "category": "AI/ML",
+      "created_at": "2026-02-16T20:57:56.451718",
+      "evaluated": true,
+      "evaluation": {
+        "bert_evaluation": {
+          "scores": {
+            "clarity": 4.56,
+            "relevancy": 1.84,
+            "uniqueness": 9.82,
+            "feasibility": 1.5,
+            "potential": 3.0
+          },
+          "overall_score": 4.14,
+          "detailed_analysis": "Clarity: Moderate (4.56/10) | Relevancy: Needs Improvement (1.84/10) | Uniqueness: Excellent (9.82/10) | Feasibility: Needs Improvement (1.5/10) | Potential: Needs Improvement (3.0/10)"
+        },
+        "openai_evaluation": {
+          "scores": {
+            "uniqueness": 0,
+            "clarity": 0,
+            "relevancy": 0,
+            "feasibility": 0,
+            "potential": 0
+          },
+          "feedback": "Error during evaluation: Error code: 401 - {'error': {'message': 'Incorrect API key provided: disabled. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+          "overall_score": 0
+        },
+        "plagiarism_check": {
+          "originality_score": 5.0,
+          "plagiarism_risk": 0.5,
+          "analysis": "Error during analysis: Error code: 401 - {'error': {'message': 'Incorrect API key provided: disabled. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+        },
+        "final_score": 2.07,
+        "combined_scores": {
+          "uniqueness": 4.91,
+          "clarity": 2.28,
+          "relevancy": 0.92,
+          "feasibility": 0.75,
+          "potential": 1.5,
+          "overall": 2.07
+        },
+        "similar_projects": []
+      },
+      "evaluated_at": "2026-02-16T20:58:05.402854"
+    },
+    {
+      "id": 2,
+      "team_name": "Code",
+      "project_title": "AI Code Review Assistant",
+      "problem_statement": "Small teams lack senior engineers for code review.",
+      "solution": "Solution\n\nGitHub integration\n\nAutomated PR feedback\n\nSecurity vulnerability detection\n\nCode quality scoring",
+      "category": "AI/ML",
+      "created_at": "2026-02-16T20:59:15.572977",
+      "evaluated": true,
+      "evaluation": {
+        "bert_evaluation": {
+          "scores": {
+            "clarity": 3.43,
+            "relevancy": 2.91,
+            "uniqueness": 10,
+            "feasibility": 0,
+            "potential": 3.0
+          },
+          "overall_score": 3.87,
+          "detailed_analysis": "Clarity: Needs Improvement (3.43/10) | Relevancy: Needs Improvement (2.91/10) | Uniqueness: Excellent (10/10) | Feasibility: Needs Improvement (0/10) | Potential: Needs Improvement (3.0/10)"
+        },
+        "openai_evaluation": {
+          "scores": {
+            "uniqueness": 0,
+            "clarity": 0,
+            "relevancy": 0,
+            "feasibility": 0,
+            "potential": 0
+          },
+          "feedback": "Error during evaluation: Error code: 401 - {'error': {'message': 'Incorrect API key provided: disabled. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+          "overall_score": 0
+        },
+        "plagiarism_check": {
+          "originality_score": 5.0,
+          "plagiarism_risk": 0.5,
+          "analysis": "Error during analysis: Error code: 401 - {'error': {'message': 'Incorrect API key provided: disabled. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}"
+        },
+        "final_score": 1.94,
+        "combined_scores": {
+          "uniqueness": 5.0,
+          "clarity": 1.72,
+          "relevancy": 1.46,
+          "feasibility": 0.0,
+          "potential": 1.5,
+          "overall": 1.94
+        },
+        "similar_projects": []
+      },
+      "evaluated_at": "2026-02-16T20:59:21.061988"
+    }
+  ]
+}
